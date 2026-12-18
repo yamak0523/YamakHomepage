@@ -1,1 +1,0 @@
-# Yamak_Homepage
