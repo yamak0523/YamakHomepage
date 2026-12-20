@@ -5,75 +5,141 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>ファイル一覧</title>
   <style>
-    body { font-family: sans-serif; max-width: 800px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #333; }
-    h1 { border-bottom: 2px solid #ccc; padding-bottom: 8px; font-size: 1.5rem; }
-    table { width: 100%; border-collapse: collapse; margin-top: 16px; }
-    th, td { border-bottom: 1px solid #ddd; padding: 10px 8px; text-align: left; }
-    th { background-color: #f5f5f5; font-size: 0.9rem; color: #555; }
-    .col-date { width: 120px; white-space: nowrap; color: #666; font-size: 0.9rem; }
-    .col-size { width: 100px; text-align: right; white-space: nowrap; color: #666; font-size: 0.9rem; }
-    a { color: #0066cc; text-decoration: none; }
-    a:hover { text-decoration: underline; }
-    tbody tr:hover { background-color: #fafafa; }
+    body {
+      font-family: sans-serif;
+      max-width: 800px;
+      margin: 40px auto;
+      padding: 0 20px;
+      line-height: 1.6;
+      color: #333;
+    }
+    h1 {
+      border-bottom: 2px solid #ccc;
+      padding-bottom: 8px;
+      font-size: 1.5rem;
+    }
+    h2 {
+      font-size: 1.1rem;
+      margin-top: 28px;
+      color: #555;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 8px;
+    }
+    th, td {
+      border-bottom: 1px solid #ddd;
+      padding: 10px 8px;
+      text-align: left;
+    }
+    th {
+      background-color: #f5f5f5;
+      font-size: 0.9rem;
+      color: #555;
+    }
+    /* 更新日とサイズを右寄せ・幅調整して見やすくする */
+    .col-date {
+      width: 120px;
+      white-space: nowrap;
+      color: #666;
+      font-size: 0.9rem;
+    }
+    .col-size {
+      width: 90px;
+      text-align: right;
+      white-space: nowrap;
+      color: #666;
+      font-size: 0.9rem;
+    }
+    a {
+      color: #0066cc;
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    /* 行にマウスを乗せたときに薄くハイライト */
+    tbody tr:hover {
+      background-color: #fafafa;
+    }
   </style>
 </head>
 <body>
+
   <h1>資料・ファイル一覧</h1>
+
+  <h2>麻雀関連ファイル</h2>
   <table>
     <thead>
       <tr>
-        <th>名前</th>
+        <th>ファイル名</th>
         <th class="col-date">更新日</th>
         <th class="col-size">サイズ</th>
       </tr>
     </thead>
     <tbody>
       <tr>
-        <td>📄 <a href="files/m_score.pdf" target="_blank" rel="noopener noreferrer">m_score.pdf</a></td>
-        <td class="col-date">2026-12-18</td>
-        <td class="col-size">138.0 KB</td>
-      </tr>
-      <tr>
-        <td>📄 <a href="files/mahjong_score_calculator_Setup.exe" target="_blank" rel="noopener noreferrer">mahjong_score_calculator_Setup.exe</a></td>
+        <td><a href="files/m_score.pdf" target="_blank" rel="noopener noreferrer">Mリーグ点数表</a></td>
         <td class="col-date">2026-12-20</td>
-        <td class="col-size">2 B</td>
+        <td class="col-size">138 KB</td>
       </tr>
       <tr>
-        <td>📄 <a href="files/msoul_score.pdf" target="_blank" rel="noopener noreferrer">msoul_score.pdf</a></td>
-        <td class="col-date">2026-12-18</td>
-        <td class="col-size">139.3 KB</td>
+        <td><a href="files/msoul_score.pdf">雀魂点数表</a></td>
+        <td class="col-date">2026-12-20</td>
+        <td class="col-size">139 KB</td>
       </tr>
       <tr>
-        <td>📄 <a href="files/riichi_quad_alert.pdf" target="_blank" rel="noopener noreferrer">riichi_quad_alert.pdf</a></td>
-        <td class="col-date">2026-12-18</td>
-        <td class="col-size">110.1 KB</td>
-      </tr>
-      <tr>
-        <td>📄 <a href="files/score_alert.pdf" target="_blank" rel="noopener noreferrer">score_alert.pdf</a></td>
-        <td class="col-date">2026-12-18</td>
-        <td class="col-size">150.7 KB</td>
-      </tr>
-      <tr>
-        <td>📄 <a href="files/score_log.pdf" target="_blank" rel="noopener noreferrer">score_log.pdf</a></td>
-        <td class="col-date">2026-12-18</td>
-        <td class="col-size">26.6 KB</td>
-      </tr>
-      <tr>
-        <td>📄 <a href="files/tempai_alert.pdf" target="_blank" rel="noopener noreferrer">tempai_alert.pdf</a></td>
-        <td class="col-date">2026-12-18</td>
+        <td><a href="files/tempai_alert.pdf">テンパイ宣言時の注意事項</a></td>
+        <td class="col-date">2026-12-20</td>
         <td class="col-size">63.9 KB</td>
       </tr>
       <tr>
-        <td>📄 <a href="files/wait_answer.pdf" target="_blank" rel="noopener noreferrer">wait_answer.pdf</a></td>
-        <td class="col-date">2026-12-18</td>
-        <td class="col-size">123.8 KB</td>
+        <td><a href="files/riichi_quad_alert.pdf">リーチ後の暗槓の注意事項</a></td>
+        <td class="col-date">2026-12-20</td>
+        <td class="col-size">110 KB</td>
       </tr>
       <tr>
-        <td>📄 <a href="files/wait_quiz.pdf" target="_blank" rel="noopener noreferrer">wait_quiz.pdf</a></td>
-        <td class="col-date">2026-12-18</td>
-        <td class="col-size">120.2 KB</td>
+        <td><a href="files/score_alert.pdf">点数計算時の注意事項</a></td>
+        <td class="col-date">2026-12-20</td>
+        <td class="col-size">151 KB</td>
+      </tr>
+      <tr>
+        <td><a href="files/wait_quiz.pdf">何待ち練習問題</a></td>
+        <td class="col-date">2026-12-20</td>
+        <td class="col-size">120 KB</td>
+      </tr>
+      <tr>
+        <td><a href="files/wait_answer.pdf">何待ち練習問題解答</a></td>
+        <td class="col-date">2026-12-20</td>
+        <td class="col-size">124 KB</td>
+      </tr>
+      <tr>
+        <td><a href="files/score_log.pdf">麻雀スコア記入表</a></td>
+        <td class="col-date">2026-12-20</td>
+        <td class="col-size">26.6 KB</td>
       </tr>
     </tbody>
   </table>
+
+  <h2>麻雀ツール類 (Windows 11向け) </h2>
+  <table>
+    <thead>
+      <tr>
+        <th>ファイル名</th>
+        <th class="col-date">更新日</th>
+        <th class="col-size">サイズ</th>
+      </tr>
+      <tr>
+        <td><a href="files/mahjong_score_calculator_Setup.exe">四人麻雀点数計算機</a></td>
+        <td class="col-date">2026-12-20</td>
+        <td class="col-size">16.1 MB</td>
+      </tr>
+    </thead>
+    <tbody>
+      
+    </tbody>
+  </table>
+
 </body>
 </html>
